@@ -1,0 +1,22 @@
+# 二进制/可执行文件
+*.exe
+*.dll
+*.lic
+*.so
+*.bin
+
+# 字体文件
+*.ttf
+
+# 运行库
+msvcp*.dll
+
+# NuGet / packages
+packages/
+*.nupkg
+
+# VS / IDE
+.vs/
+*.suo
+*.user
+*.sln.docstates
